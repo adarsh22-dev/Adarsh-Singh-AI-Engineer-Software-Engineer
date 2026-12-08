@@ -1,0 +1,156 @@
+{
+  "identity": {
+    "name": "ADARSH",
+    "roleTitle": "Claude AI Engineer | AI Adoption Specialist | Prompt Engineering | RAG | Workflow Automation | Responsible AI",
+    "domain": "adarsh.dev",
+    "location": "Mumbai, India",
+    "timezone": "Asia/Kolkata"
+  },
+  "about": {
+    "headline": "Building AI tools that people can actually use at work.",
+    "intro": "AI engineering for practical adoption, reliable workflows and responsible delivery.",
+    "bio": [
+      "I build AI tools that people can actually use at work. Over 6 years I have moved from ecommerce storefronts to agentic AI systems built with Claude, OpenAI and Gemini, and I use Claude Code every day (I hold Anthropic's Claude Code in Action certificate).",
+      "I do my best work alongside the people who will use the tool: listening to what slows them down, turning that into a clear use case, then building and testing it together.",
+      "I care about safe use too, which is why my projects include guardrails, confidence scores and human approval steps.",
+      "I'm based in Mumbai and comfortable working onsite with a client team."
+    ],
+    "availability": "Claude AI Engineer | Mumbai, India",
+    "contactLabel": "Professional Profile",
+    "contactValue": "",
+    "links": [],
+    "scope": ["Claude", "OpenAI", "Gemini", "RAG", "Workflow Automation", "Responsible AI"],
+    "blocks": [
+      [
+        "Technical Skills",
+        [
+          "Claude (Claude Code, Anthropic API), OpenAI / ChatGPT, Gemini, GitHub Copilot, Cursor",
+          "System instructions, few-shot and structured-output prompts, prompt chains and reusable templates",
+          "Use case design: customer support agents, commerce copilots, workflow automation, multi-agent systems (LangGraph, CrewAI, AutoGen), PoCs and pilots",
+          "RAG pipelines, ChromaDB and pgvector, Model Context Protocol (MCP)",
+          "REST APIs, Python, FastAPI, JavaScript, TypeScript, Node.js, enterprise system integrations",
+          "Python automation scripts, API-driven data pipelines, Power Apps, Power Automate",
+          "Guardrails, confidence scoring, human-in-the-loop approvals, database access control, rate limiting",
+          "Delivery: Langfuse observability, Git, GitHub Actions, Docker"
+        ]
+      ],
+      [
+        "Experience",
+        [
+          "Software Developer, Centre for Internet Studies & Artificial Intelligence: Build AI-powered applications and agent workflows with Claude, OpenAI and Gemini, including prompts, RAG and tool calls.",
+          "Use Claude Code, GitHub Copilot and Cursor daily for design, coding, testing and debugging, and show others how to get good results from them.",
+          "Add guardrails, confidence scoring and human approval steps so AI output is reviewed before anyone acts on it.",
+          "Software Developer: Replaced repetitive manual work with Python scripts and API-driven data syncs, cutting manual effort by about 70%, and kept high-traffic ecommerce pages stable and fast.",
+          "Frontend Web Developer: Delivered 50+ ecommerce and content projects with clients, connected storefronts to payment gateways and third-party APIs, and trained colleagues.",
+          "WordPress Developer: Built and maintained content and ecommerce interfaces, fixing UI and integration issues with minimal downtime."
+        ]
+      ],
+      [
+        "Selected Projects",
+        [
+          "NEXUS AI: Enterprise multi-agent platform bringing retrieval, agentic workflows, guardrails, confidence scoring, human approvals and AI evaluation together, with OpenAI, Gemini and Claude behind one orchestration layer.",
+          "Customer Support AI Agent: Resolves multi-vendor service requests from wholesalers, vendors, retailers, admins and consumers.",
+          "NexusAI OS: Thirty CrewAI multi-agent projects with RAG, memory, token and cost tracking, and an interactive dashboard.",
+          "ECOM: Multi-tenant customer assistant and admin BI copilot with streaming answers, tool calls against live data and database-level row security."
+        ]
+      ],
+      [
+        "What I Bring",
+        [
+          "Finding the right use cases: sitting with the people doing the work, spotting what slows their day down, and turning it into a documented use case with a reusable prompt template.",
+          "Using AI safely: guardrails, confidence scores and human approval are a habit, not an afterthought.",
+          "Helping people get comfortable: explaining technical things in plain language, and taking on workshops and monthly adoption reporting."
+        ]
+      ],
+      [
+        "Education",
+        [
+          "BCA, Computer Science",
+          "Bharati Vidyapeeth, Mumbai",
+          "Jul 2017 - Jul 2021"
+        ]
+      ],
+      [
+        "Certifications",
+        [
+          "Claude Code in Action - Anthropic",
+          "Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI - Coursera",
+          "Building AI Agents and Agentic Workflows Specialization - IBM (Coursera)",
+          "Generative AI Mastermind - Outskill",
+          "Complete Generative AI: Build Pro Web, Mobile and SaaS Apps - Udemy",
+          "Google Project Management Certificate - Google"
+        ]
+      ]
+    ]
+  },
+  "projects": [
+    {
+      "slot": "btq",
+      "title": "NEXUS AI",
+      "kind": "Enterprise AI",
+      "headline": "Enterprise multi-agent intelligence platform.",
+      "desc": "Brings knowledge retrieval, agentic workflows, guardrails, confidence scoring, human approvals and AI evaluation together in one enterprise workflow system. Teams can switch between OpenAI, Gemini and Claude behind a single orchestration layer.",
+      "role": "AI Engineer",
+      "tags": ["Python", "LangGraph", "RAG", "MCP"],
+      "captions": ["Knowledge", "Workflows"],
+      "url": "https://nexus-ai-os-ten.vercel.app"
+    },
+    {
+      "slot": "shield-tower",
+      "title": "Customer Support AI Agent",
+      "kind": "Multi-vendor platform",
+      "headline": "AI-driven resolution for multi-party service requests.",
+      "desc": "An AI agent that resolves service requests raised through forms by wholesalers, vendors, retailers, admins and consumers on a multi-vendor platform.",
+      "role": "AI Developer",
+      "tags": ["LLM", "AI Agent", "Forms"],
+      "captions": ["Requests", "Resolution"],
+      "url": ""
+    },
+    {
+      "slot": "bynar",
+      "title": "NexusAI OS",
+      "kind": "Agentic AI platform",
+      "headline": "A learning and operations platform for multi-agent systems.",
+      "desc": "Thirty CrewAI multi-agent projects from beginner to advanced, with RAG, memory, token and cost tracking, and an interactive dashboard.",
+      "role": "Creator",
+      "tags": ["Python", "CrewAI", "FastAPI", "Langfuse"],
+      "captions": ["Agents", "Dashboard"],
+      "url": "https://nexus-ai-os-ten.vercel.app"
+    },
+    {
+      "slot": "map",
+      "title": "ECOM",
+      "kind": "Multi-tenant commerce",
+      "headline": "Customer and business intelligence copilots.",
+      "desc": "A customer assistant and an admin BI copilot with streaming answers and tool calls against live data. Database-level row security enforces access control.",
+      "role": "Full-stack Engineer",
+      "tags": ["Next.js", "ASP.NET Core", "PostgreSQL"],
+      "captions": ["Copilot", "Analytics"],
+      "url": ""
+    },
+    {
+      "slot": "btq-copy",
+      "shape": "btq",
+      "title": "NEXUS AI (Copy)",
+      "kind": "Enterprise AI",
+      "headline": "Enterprise multi-agent intelligence platform.",
+      "desc": "Placeholder duplicate of NEXUS AI. Replace this copy with your next project's headline, description and links. Reuses the NEXUS AI 3D sculpture.",
+      "role": "AI Engineer",
+      "tags": ["Python", "LangGraph", "RAG", "MCP"],
+      "captions": ["Knowledge", "Workflows"],
+      "url": ""
+    },
+    {
+      "slot": "bynar-copy",
+      "shape": "bynar",
+      "title": "NexusAI OS (Copy)",
+      "kind": "Agentic AI platform",
+      "headline": "A learning and operations platform for multi-agent systems.",
+      "desc": "Placeholder duplicate of NexusAI OS. Replace this copy with your next project's headline, description and links. Reuses the NexusAI OS 3D sculpture.",
+      "role": "Creator",
+      "tags": ["Python", "CrewAI", "FastAPI", "Langfuse"],
+      "captions": ["Agents", "Dashboard"],
+      "url": ""
+    }
+  ]
+}
