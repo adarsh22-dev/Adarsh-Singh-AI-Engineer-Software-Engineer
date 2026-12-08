@@ -16,9 +16,11 @@
       "I'm based in Mumbai and comfortable working onsite with a client team."
     ],
     "availability": "Claude AI Engineer | Mumbai, India",
-    "contactLabel": "Professional Profile",
+    "contactLabel": "Contact",
     "contactValue": "",
-    "links": [],
+    "links": [
+      ["GitHub", "https://github.com/adarsh22-dev"]
+    ],
     "scope": ["Claude", "OpenAI", "Gemini", "RAG", "Workflow Automation", "Responsible AI"],
     "blocks": [
       [
@@ -80,6 +82,12 @@
           "Complete Generative AI: Build Pro Web, Mobile and SaaS Apps - Udemy",
           "Google Project Management Certificate - Google"
         ]
+      ],
+      [
+        "Contact Us",
+        [
+          "For professional inquiries, connect with me on GitHub."
+        ]
       ]
     ]
   },
@@ -89,9 +97,9 @@
       "title": "NEXUS AI",
       "kind": "Enterprise AI",
       "headline": "Enterprise multi-agent intelligence platform.",
-      "desc": "Brings knowledge retrieval, agentic workflows, guardrails, confidence scoring, human approvals and AI evaluation together in one enterprise workflow system. Teams can switch between OpenAI, Gemini and Claude behind a single orchestration layer.",
+      "desc": "Brings RAG, agentic workflows, guardrails, confidence scoring, human approvals and AI evaluation together in one enterprise workflow system. Built with Python, LangGraph, PostgreSQL and pgvector, MCP, OpenAI, Gemini and Claude behind a single orchestration layer.",
       "role": "AI Engineer",
-      "tags": ["Python", "LangGraph", "RAG", "MCP"],
+      "tags": ["Python", "LangGraph", "PostgreSQL", "pgvector", "MCP", "OpenAI", "Gemini", "Claude"],
       "captions": ["Knowledge", "Workflows"],
       "url": "https://nexus-ai-os-ten.vercel.app"
     },
@@ -111,9 +119,9 @@
       "title": "NexusAI OS",
       "kind": "Agentic AI platform",
       "headline": "A learning and operations platform for multi-agent systems.",
-      "desc": "Thirty CrewAI multi-agent projects from beginner to advanced, with RAG, memory, token and cost tracking, and an interactive dashboard.",
+      "desc": "Thirty CrewAI multi-agent projects from beginner to advanced, with RAG, memory, token and cost tracking, and an interactive dashboard. Built with Python 3.12, FastAPI, ChromaDB, Langfuse, Docker Compose and Next.js 15.",
       "role": "Creator",
-      "tags": ["Python", "CrewAI", "FastAPI", "Langfuse"],
+      "tags": ["Python 3.12", "CrewAI", "FastAPI", "ChromaDB", "Langfuse", "Next.js 15"],
       "captions": ["Agents", "Dashboard"],
       "url": "https://nexus-ai-os-ten.vercel.app"
     },
@@ -122,34 +130,10 @@
       "title": "ECOM",
       "kind": "Multi-tenant commerce",
       "headline": "Customer and business intelligence copilots.",
-      "desc": "A customer assistant and an admin BI copilot with streaming answers and tool calls against live data. Database-level row security enforces access control.",
+      "desc": "A customer assistant and an admin BI copilot with streaming answers and tool calls against live data. Built with Next.js 14, ASP.NET Core 8, PostgreSQL Row Level Security and Vercel AI SDK.",
       "role": "Full-stack Engineer",
-      "tags": ["Next.js", "ASP.NET Core", "PostgreSQL"],
+      "tags": ["Next.js 14", "ASP.NET Core 8", "PostgreSQL RLS", "Vercel AI SDK"],
       "captions": ["Copilot", "Analytics"],
-      "url": ""
-    },
-    {
-      "slot": "btq-copy",
-      "shape": "btq",
-      "title": "NEXUS AI (Copy)",
-      "kind": "Enterprise AI",
-      "headline": "Enterprise multi-agent intelligence platform.",
-      "desc": "Placeholder duplicate of NEXUS AI. Replace this copy with your next project's headline, description and links. Reuses the NEXUS AI 3D sculpture.",
-      "role": "AI Engineer",
-      "tags": ["Python", "LangGraph", "RAG", "MCP"],
-      "captions": ["Knowledge", "Workflows"],
-      "url": ""
-    },
-    {
-      "slot": "bynar-copy",
-      "shape": "bynar",
-      "title": "NexusAI OS (Copy)",
-      "kind": "Agentic AI platform",
-      "headline": "A learning and operations platform for multi-agent systems.",
-      "desc": "Placeholder duplicate of NexusAI OS. Replace this copy with your next project's headline, description and links. Reuses the NexusAI OS 3D sculpture.",
-      "role": "Creator",
-      "tags": ["Python", "CrewAI", "FastAPI", "Langfuse"],
-      "captions": ["Agents", "Dashboard"],
       "url": ""
     }
   ]

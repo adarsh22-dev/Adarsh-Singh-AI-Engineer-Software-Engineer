@@ -89,6 +89,18 @@ indexJs = indexJs
   .replace(/(e\.kind===(?:`home`|"home")\?`\$\{Io\} - )[^`]*(`)/g, `$1${cfg.identity.roleTitle}$2`)
   .replace(/Software Engineer/g, cfg.identity.roleTitle);
 
+const contactUrl = cfg.about.links[0]?.[1];
+if (contactUrl) {
+  const navPrefix = "var Xf=[[`Work`,ss],[`About`,os]";
+  const navStart = indexJs.indexOf(navPrefix);
+  const navEnd = indexJs.indexOf("]]", navStart);
+  if (navStart === -1 || navEnd === -1) throw new Error("Could not find the primary navigation");
+  const nav = "var Xf=[[`Work`,ss],[`About`,os],[`Contact`,()=>window.open(" +
+    JSON.stringify(contactUrl) +
+    ",`_blank`,`noopener,noreferrer`)]]";
+  indexJs = indexJs.slice(0, navStart) + nav + indexJs.slice(navEnd + 2);
+}
+
 fs.writeFileSync(indexJsPath, indexJs);
 console.log("updated", path.basename(indexJsPath));
 
@@ -99,7 +111,7 @@ let aboutJs = fs.readFileSync(aboutJsPath, "utf8");
 const aboutObj = {
   headline: cfg.about.headline,
   intro: cfg.about.intro,
-  bio: cfg.about.bio,
+  bio: cfg.about.intro ? [cfg.about.intro, ...cfg.about.bio] : cfg.about.bio,
   availability: cfg.about.availability,
   email: cfg.about.contactValue,
   links: cfg.about.links,
@@ -110,15 +122,33 @@ const aboutObj = {
 
 aboutJs = replaceBalanced(aboutJs, "var h={", JSON.stringify(aboutObj));
 const label = cfg.about.contactLabel || "Email";
-aboutJs = aboutJs
-  .replace(/(?:`GitHub`|"GitHub"|`Email`|"Email")/g, JSON.stringify(label))
-  .replace(/(?:`GITHUB`|"GITHUB"|`EMAIL`|"EMAIL")/g, JSON.stringify(label.toUpperCase()));
+const contactPanelStart = aboutJs.indexOf("function T()");
+const contactPanelEnd = aboutJs.indexOf("function E(", contactPanelStart);
+if (contactPanelStart === -1 || contactPanelEnd === -1) {
+  throw new Error("Could not find the About contact panel");
+}
+let contactPanel = aboutJs.slice(contactPanelStart, contactPanelEnd);
+contactPanel = contactPanel
+  .replace(/label:(?:`[^`]*`|"[^"]*")/, `label:${JSON.stringify(label)}`)
+  .replace(/label:(?:`X`|"X")/, `label:${JSON.stringify(cfg.about.links[0]?.[0] || "Profile")}`)
+  .replace(/text:`Send a DM ↗`/, "text:`Open profile ↗`");
+aboutJs = aboutJs.slice(0, contactPanelStart) + contactPanel + aboutJs.slice(contactPanelEnd);
 
-const linkPattern = "var[,x]=h.links[0],S=";
-const contactPattern = "children:t??(0,_.jsx)(T,{})";
-aboutJs = aboutJs
-  .replace(linkPattern, 'var[,x]=h.links[0]||["",""],S=')
-  .replace(contactPattern, "children:t??(h.email||h.links.length?(0,_.jsx)(T,{}):null)");
+const linkPattern = /var\[,x\]=h\.links\[0\](?:\|\|\["",""\])?,S=/;
+if (!linkPattern.test(aboutJs)) throw new Error("Could not find the About link initialization");
+aboutJs = aboutJs.replace(linkPattern, 'var[,x]=h.links[0]||["",""],S=');
+
+const contactGuard = "h.email?(0,_.jsx)(T,{}):null";
+if (!aboutJs.includes(contactGuard)) {
+  const previousContactPatterns = [
+    "children:t??(0,_.jsx)(T,{})",
+    "children:t??(h.email||h.links.length?(0,_.jsx)(T,{}):null)",
+    "h.email||h.links.length?(0,_.jsx)(T,{}):null",
+  ];
+  const previousContactPattern = previousContactPatterns.find((pattern) => aboutJs.includes(pattern));
+  if (!previousContactPattern) throw new Error("Could not find the About contact section");
+  aboutJs = aboutJs.replace(previousContactPattern, contactGuard);
+}
 
 fs.writeFileSync(aboutJsPath, aboutJs);
 console.log("updated", path.basename(aboutJsPath));
